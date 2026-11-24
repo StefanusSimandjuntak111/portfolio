@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stefanus Simandjuntak — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Stefanus Simandjuntak</a>
+      <nav class="nav" id="nav" aria-label="Utama">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-ghost" href="#contact">Hubungin</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container hero-content">
+      <h1>Halo, saya <strong>Stefanus Simandjuntak</strong>.</h1>
+      <p class="lede">
+        Perancang &amp; developer yang fokus membangun produk yang utuh, dari ide
+        sampai halaman perkenalan yang cepat dipakai orang.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">Lihat proyek</a>
+        <a class="btn btn-ghost" href="#contact">Kirim pesan</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">Tentang</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Saya <strong>Stefanus Simandjuntak</strong>, perancang &amp;
+            developer yang fokus membangun produk yang utuh — dari ide, desain,
+            hingga halaman yang cepat dipakai orang. Saya percaya fitur yang
+            ramah pengguna lebih utama daripada teknologi yang memukau.
+          </p>
+          <p>
+            Saat ini mengarahkan diri pada portofolio ini serta menyelesaikan
+            lokomotif tugas yang membutuhkan kejelasan antarmuka, kode yang
+            rapi, dan dokumentasi yang mudah dicerna.
+          </p>
+        </div>
+        <div class="about-meta">
+          <div class="meta-item">
+            <strong>Lokasi</strong>
+            <span>Jakarta, Indonesia</span>
+          </div>
+          <div class="meta-item">
+            <strong>Yang aku senangi</strong>
+            <span>Desain sistem, kode yang keras, dokumentasi yang jelas.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Proyek</h2>
+      <p class="section-lede">
+        Beberapa produk dan eksplorasi yang sudah saya kerjakan. Pilih salah
+        satu untuk lihat ringkasan singkat.
+      </p>
+      <div class="projects-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Portfolio Depan</h3>
+            <p>
+              Portofolio statis diri saya: HTML, CSS, JS — siap deploy ke
+              Vercel. Domain: <code>stefanussimandjuntak.my.id</code>.
+            </p>
+            <span class="tag">Deployment</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Kontribusi Software House</h3>
+            <p>
+              Pekerjaan dalam proyek perangkat lunak untuk klien, mencakup
+              desain antarmuka, pengembangan front-end, dan dokumentasi.
+              Fokus pada usability &amp; kualitas kode.
+            </p>
+            <span class="tag">Software House</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Hubungi</h2>
+      <p class="section-lede">
+        Kirim pesan biasa, atau hubungi langsung lewat media sosial.
+      </p>
+      <form class="contact-form" id="contact-form">
+        <label for="name">Nama</label>
+        <input id="name" name="name" type="text" placeholder="Nama Anda" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="email@contoh.com" required />
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tulis pesannya…" required></textarea>
+
+        <button class="btn btn-primary" type="submit">Kirim</button>
+      </form>
+      <p class="form-status" id="form-status" role="status"></p>
+      <div class="contact-info">
+        <p>Hubungi langsung:</p>
+        <p>📧 <a href="mailto:hello@stefanussimandjuntak.my.id">hello@stefanussimandjuntak.my.id</a></p>
+        <p>📱 DM di: <a href="https://instagram.com/stefanussimandjuntak">@stefanussimandjuntak</a></p>
+      </div>
+      </div>
+      </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Stefanus Simandjuntak. Dibuat dengan HTML &amp; CSS statis.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
