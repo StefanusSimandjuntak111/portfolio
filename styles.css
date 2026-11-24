@@ -122,6 +122,9 @@ a:hover { text-decoration: underline; }
 }
 .contact-form input:focus,
 .contact-form textarea:focus { outline: 2px solid var(--accent-soft); border-color: var(--accent); }
+.contact-info { margin-top: 24px; padding: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.contact-info p { margin-bottom: 6px; }
+.contact-info a { font-weight: 600; color: var(--accent); }
 .form-status { min-height: 20px; font-size: 14px; color: var(--text-muted); }
 
 .site-footer {
