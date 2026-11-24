@@ -37,3 +37,4 @@ old-html-static-backup/
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.env*

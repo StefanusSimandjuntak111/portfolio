@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Stefanus Simandjuntak — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Georgia&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -16,7 +19,7 @@
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="btn btn-ghost" href="#contact">Hubungin</a>
+      <a class="btn btn-primary" href="#contact">Hubungin</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
@@ -25,7 +28,7 @@
 
   <section class="hero" id="home">
     <div class="container hero-content">
-      <h1>Halo, saya <strong>Stefanus Simandjuntak</strong>.</h1>
+      <h1>Halo, saya <strong>Stefanus Simandjuntak.</strong></h1>
       <p class="lede">
         Perancang &amp; developer yang fokus membangun produk yang utuh, dari ide
         sampai halaman perkenalan yang cepat dipakai orang.
@@ -56,10 +59,12 @@
         </div>
         <div class="about-meta">
           <div class="meta-item">
+            <span class="meta-dot"></span>
             <strong>Lokasi</strong>
             <span>Jakarta, Indonesia</span>
           </div>
           <div class="meta-item">
+            <span class="meta-dot"></span>
             <strong>Yang aku senangi</strong>
             <span>Desain sistem, kode yang keras, dokumentasi yang jelas.</span>
           </div>
@@ -68,7 +73,7 @@
     </div>
   </section>
 
-  <section class="section" id="projects">
+  <section class="section section-alternate" id="projects">
     <div class="container">
       <h2 class="section-title">Proyek</h2>
       <p class="section-lede">
@@ -76,20 +81,20 @@
         satu untuk lihat ringkasan singkat.
       </p>
       <div class="projects-grid">
-        <article class="card">
+        <article class="card card-project">
           <div class="card-body">
-            <h3>Portfolio Depan</h3>
-            <p>
+            <h3 class="card-title">Portfolio Depan</h3>
+            <p class="card-desc">
               Portofolio statis diri saya: HTML, CSS, JS — siap deploy ke
               Vercel. Domain: <code>stefanussimandjuntak.my.id</code>.
             </p>
             <span class="tag">Deployment</span>
           </div>
         </article>
-        <article class="card">
+        <article class="card card-project">
           <div class="card-body">
-            <h3>Kontribusi Software House</h3>
-            <p>
+            <h3 class="card-title">Software House</h3>
+            <p class="card-desc">
               Pekerjaan dalam proyek perangkat lunak untuk klien, mencakup
               desain antarmuka, pengembangan front-end, dan dokumentasi.
               Fokus pada usability &amp; kualitas kode.
@@ -101,7 +106,7 @@
     </div>
   </section>
 
-  <section class="section" id="contact">
+  <section class="section section-alt-2" id="contact">
     <div class="container">
       <h2 class="section-title">Hubungi</h2>
       <p class="section-lede">
@@ -119,14 +124,13 @@
 
         <button class="btn btn-primary" type="submit">Kirim</button>
       </form>
-      <p class="form-status" id="form-status" role="status"></p>
       <div class="contact-info">
         <p>Hubungi langsung:</p>
-        <p>📧 <a href="mailto:hello@stefanussimandjuntak.my.id">hello@stefanussimandjuntak.my.id</a></p>
-        <p>📱 DM di: <a href="https://instagram.com/stefanussimandjuntak">@stefanussimandjuntak</a></p>
+        <p>✉ hello@stefanussimandjuntak.my.id</p>
+        <p>DM di: <a href="https://instagram.com/stefanussimandjuntak">@stefanussimandjuntak</a></p>
       </div>
-      </div>
-      </section>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <p>&copy; 2026 Stefanus Simandjuntak. Dibuat dengan HTML &amp; CSS statis.</p>
