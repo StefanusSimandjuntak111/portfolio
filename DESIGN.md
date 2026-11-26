@@ -26,7 +26,7 @@ The portfolio is a deliverable, not a costume. Every visual choice must serve ei
 
 - **Headings & Body:** `Inter` (sans) — single type family, weight hierarchy (400/500/600/700), no serif. Clean, neutral, modern.
 - **Monospace (code block only):** `JetBrains Mono` — reserved for code, technical tags, and inline code. Never used as a decorative heading.
-- **Why:** Georgia serif feels heavy and corporate. Single sans family with weight variation creates clear hierarchy without competing typefaces.
+- **Why:** Single sans family with weight variation creates clear hierarchy without competing typefaces.
 
 ### Color Palette
 
