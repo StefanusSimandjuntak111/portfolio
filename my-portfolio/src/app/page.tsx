@@ -144,10 +144,28 @@ export default function Home() {
               </a>
             </div>
 
-              {/* Scroll indicator */}
-              <div className="mt-12 animate-bounce">
-                <ChevronDownIcon className="w-6 h-6 text-[var(--brand-text-muted)]" />
+            {/* Scroll indicator */}
+            <div className="mt-12 animate-bounce">
+              <ChevronDownIcon className="w-6 h-6 text-[var(--brand-text-muted)]" />
+            </div>
+          </div>
+          {/* Visual band — asymmetric hero focal point */}
+          <div className="hero-band">
+            <div className="band-decoration">
+              <div className="band-shape band-shape-1"></div>
+              <div className="band-shape band-shape-2"></div>
+              <div className="band-shape band-shape-3"></div>
+            </div>
+            <div className="band-content">
+              <div className="signature-in-band">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                  <path d="M20.5 20.5L11 11" />
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" />
+                </svg>
               </div>
+              <p className="band-caption">&#8220;Design is not just how it looks, but how it works&#8221;</p>
+            </div>
           </div>
         </section>
 
